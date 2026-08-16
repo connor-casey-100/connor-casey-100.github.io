@@ -1,4 +1,7 @@
-# Connor Casey ePortfolio
+---
+layout: default
+title: Connor Casey ePortfolio
+---
 
 ## Professional Self-Assessment
 
