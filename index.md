@@ -1,3 +1,5 @@
+# Connor Casey ePortfolio
+
 ## Professional Self-Assessment
 
 Throughout my computer science degree program and the development of this ePortfolio, I have developed a solid foundation across software design, system architectures, and defensive programming. My coursework has shown me the importance of writing clean, maintainable code while ensuring good security, scalability, and user experience. As a software developer, my goal is to build reliable solutions that solve real-world problems. Developing this portfolio has allowed me to reflect on my growth, refine my technical skills, and showcase my readiness to enter the computer science job market.
