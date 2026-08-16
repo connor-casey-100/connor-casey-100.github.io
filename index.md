@@ -1,7 +1,3 @@
-# Professional ePortfolio
-
----
-
 ## Professional Self-Assessment
 
 *Self-Assessment coming soon.*
