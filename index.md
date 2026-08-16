@@ -15,7 +15,7 @@ My academic journey has provided extensive hands-on experience across multiple c
 The centerpiece of this ePortfolio is an enhanced Android Inventory Tracking Application, originally developed in *CS 360: Mobile Architecture and Programming*. While it began as a simple mobile application with local SQLite storage and automated SMS out-of-stock alerts, I selected it for enhancement across three distinct technical categories to showcase the full range of my abilities:
 
 1. **Software Engineering and Design:** I refactored the application’s architecture to align with Model-View-Controller (MVC) and Material Design 3 guidelines. This separated UI views from business logic and controllers and integrated Material Design 3 components.
-2. **Algorithms and Data Structures:** I eliminated performance-heavy disk reads by implementing an in-memory `InventoryCache` utilizing a HashMap for $O(1)$ constant-time search lookups. Additionally, I built an `InventorySorter` class featuring a custom QuickSort algorithm ($O(n \log n)$ average time complexity), allowing users to sort inventory items by quantity or name.
+2. **Algorithms and Data Structures:** I eliminated performance-heavy disk reads by implementing an in-memory `InventoryCache` utilizing a HashMap for *O*(1) constant-time search lookups. Additionally, I built an `InventorySorter` class featuring a custom QuickSort algorithm *O*(*n* log *n*) average time complexity, allowing users to sort inventory items by quantity or name.
 3. **Databases and Security:** I transitioned the database architecture from basic plaintext credential storage into a cryptographic authentication system. Using SHA-256 hashing and unique 16-byte salts generated via `SecureRandom`, passwords are secure against unauthorized exposure. I also separated database operations into dedicated DAOs (`UserDao` and `InventoryDao`).
 
 ---
@@ -36,13 +36,13 @@ Explore the original and enhanced Inventory Tracking Android Application:
 ## Artifact Enhancement Narratives
 
 ### Enhancement 1: Software Design and Engineering
-* **Overview** Brief description of enhancement one
+* **Overview** Refactored the application to an MVC architecture while upgrading the UI to Material Design 3 standards. Separated the business logic from UI rendering.
 * **Full Narrative:** [Read Enhancement One Narrative (PDF)](./narratives/Enhancement%20One%20Narrative%20Connor%20Casey.pdf)
 
 ### Enhancement 2: Data Structures and Algorithms
-* **Overview** Brief description of enhancement two
+* **Overview** Implemented an in-memory `InventoryCache` using a HashMap to enable *O*(1) constant-time search queries on the main dashboard. Added an `InventorySorter` with an *O*(*n* log *n*) QuickSort algorithm to reorder inventory by quantity or name.
 * **Full Narrative:** [Read Enhancement Two Narrative (PDF)](./narratives/Enhancement%20Two%20Narrative%20Connor%20Casey.pdf)
 
 ### Enhancement 3: Databases
-* **Overview** Brief description of enhancement three
+* **Overview** Transitioned from a plaintext credential storage to a secure authentication system using salted SHA-256 cryptographic hashing. Separated database operations in DAO classes.
 * **Full Narrative:** [Read Enhancement One Narrative (PDF)](./narratives/Enhancement%20Three%20Narrative%20Connor%20Casey.pdf)
