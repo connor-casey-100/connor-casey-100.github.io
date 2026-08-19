@@ -26,7 +26,7 @@ The centerpiece of this ePortfolio is an enhanced Android Inventory Tracking App
 ---
 
 ## Code Review
-* **Walkthrough Video:** [Code Review Video Link (Placeholder)](#)
+* **Walkthrough Video:** [Code Review Video Link (YouTube)](https://youtu.be/a_NU3K-Hs3k)
 
 ---
 
@@ -50,4 +50,4 @@ Explore the original and enhanced Inventory Tracking Android Application:
 
 ### Enhancement 3: Databases
 * **Overview** Transitioned from a plaintext credential storage to a secure authentication system using salted SHA-256 cryptographic hashing. Separated database operations in DAO classes.
-* **Full Narrative:** [Read Enhancement One Narrative (PDF)](./narratives/Enhancement%20Three%20Narrative%20Connor%20Casey.pdf)
+* **Full Narrative:** [Read Enhancement Three Narrative (PDF)](./narratives/Enhancement%20Three%20Narrative%20Connor%20Casey.pdf)
