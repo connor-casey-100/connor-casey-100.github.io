@@ -25,11 +25,6 @@ The centerpiece of this ePortfolio is an enhanced Android Inventory Tracking App
 
 ---
 
-## Code Review
-* **Walkthrough Video:** [Code Review Video Link (YouTube)](https://youtu.be/a_NU3K-Hs3k)
-
----
-
 ## Course Artifacts
 Explore the original and enhanced Inventory Tracking Android Application:
 
